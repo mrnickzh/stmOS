@@ -2,20 +2,30 @@
 
 **Just a GPOS for very perf-constrained systems**
 
-**Features:**
+## Features:
+
 (+) - scheduler
+
 (+) - memory allocator
+
 (+/-) - drivers 
+
 (+/-) - user-made applications
+
 (+/-) - standart library
+
 (-) - memory handles system
+
 (-) - filesystem
+
 (-) - XIP
 
-**Requirements:**
+## Requirements:
+
 !!! TBD !!!
 
-**Contributing:**
+## Contributing:
+
 The 2 most favourable kinds of contributions are:
 - more peripheral drivers
 - more MCUs support
